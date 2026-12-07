@@ -454,6 +454,33 @@ export const certifications = [
   { title: 'Machine Learning', issuer: 'Stanford Online · Coursera', date: 'Jan 2019', image: asset('certs/stanford-ml.webp'), verify: 'https://coursera.org/verify/JK77QVGSFK4J' },
 ];
 
+// Photos from the robotics journey (moved over from the old site's gallery).
+export const journey = [
+  { image: asset('img/journey/01.webp'), thumb: asset('img/journey/01-sm.webp'), w: 1152, h: 520, alt: 'Selfie with a quadruped robot' },
+  { image: asset('img/journey/02.webp'), thumb: asset('img/journey/02-sm.webp'), w: 873, h: 520, alt: 'Drones laid out in a hall before a test' },
+  { image: asset('img/journey/03.webp'), thumb: asset('img/journey/03-sm.webp'), w: 822, h: 520, alt: 'Team working on drones at a field station' },
+  { image: asset('img/journey/04.webp'), thumb: asset('img/journey/04-sm.webp'), w: 418, h: 520, alt: 'Indian Air Force swarm drone competition trophy and certificate' },
+  { image: asset('img/journey/05.webp'), thumb: asset('img/journey/05-sm.webp'), w: 441, h: 520, alt: 'Drone Olympics winners with the prize cheque' },
+  { image: asset('img/journey/06.webp'), thumb: asset('img/journey/06-sm.webp'), w: 390, h: 520, alt: 'Aero India 2019 Drone Olympics medal' },
+  { image: asset('img/journey/07.webp'), thumb: asset('img/journey/07-sm.webp'), w: 293, h: 520, alt: 'At an exhibition booth with a fixed-wing UAV' },
+  { image: asset('img/journey/08.webp'), thumb: asset('img/journey/08-sm.webp'), w: 693, h: 520, alt: 'Group photo with friends at sunset' },
+  { image: asset('img/journey/09.webp'), thumb: asset('img/journey/09-sm.webp'), w: 693, h: 520, alt: 'Night drone testing' },
+  { image: asset('img/journey/10.webp'), thumb: asset('img/journey/10-sm.webp'), w: 693, h: 520, alt: 'Drone swarm laid out in the desert' },
+  { image: asset('img/journey/11.webp'), thumb: asset('img/journey/11-sm.webp'), w: 239, h: 520, alt: 'Lockheed Martin certificate' },
+  { image: asset('img/journey/12.webp'), thumb: asset('img/journey/12-sm.webp'), w: 1099, h: 520, alt: 'UAS-DTU team with their drones' },
+  { image: asset('img/journey/13.webp'), thumb: asset('img/journey/13-sm.webp'), w: 693, h: 520, alt: 'Field testing with the team' },
+  { image: asset('img/journey/14.webp'), thumb: asset('img/journey/14-sm.webp'), w: 693, h: 520, alt: 'Swarm formation on a ground-station map' },
+  { image: asset('img/journey/15.webp'), thumb: asset('img/journey/15-sm.webp'), w: 693, h: 520, alt: 'Working in the lab' },
+  { image: asset('img/journey/16.webp'), thumb: asset('img/journey/16-sm.webp'), w: 693, h: 520, alt: 'Whiteboard plan for a swarm mission' },
+  { image: asset('img/journey/17.webp'), thumb: asset('img/journey/17-sm.webp'), w: 390, h: 520, alt: 'Unpacking drones for a competition' },
+  { image: asset('img/journey/18.webp'), thumb: asset('img/journey/18-sm.webp'), w: 924, h: 520, alt: 'Truck loaded with gear for a field trip' },
+  { image: asset('img/journey/19.webp'), thumb: asset('img/journey/19-sm.webp'), w: 693, h: 520, alt: 'Friends on a rooftop at dusk' },
+  { image: asset('img/journey/20.webp'), thumb: asset('img/journey/20-sm.webp'), w: 520, h: 520, alt: 'Selfie with a friend' },
+  { image: asset('img/journey/21.webp'), thumb: asset('img/journey/21-sm.webp'), w: 311, h: 520, alt: 'Swarm of drones on the lab floor' },
+  { image: asset('img/journey/22.webp'), thumb: asset('img/journey/22-sm.webp'), w: 924, h: 520, alt: 'Drone swarm flying at sunset' },
+  { image: asset('img/journey/23.webp'), thumb: asset('img/journey/23-sm.webp'), w: 1128, h: 520, alt: 'Project poster at an exhibition' },
+];
+
 export const avocations = [
   { title: 'Painting', text: 'Mostly acrylics, often of space. It’s how I slow down.', image: asset('img/painting.webp') },
   { title: 'Violin', text: 'Still a beginner, and still practicing my scales.', image: asset('img/violin.webp') },

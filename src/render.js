@@ -1,6 +1,6 @@
 import {
   profile, stats, education, skills, timeline, experience,
-  categories, projects, publications, blogs, certifications, avocations,
+  categories, projects, publications, blogs, certifications, journey, avocations,
 } from './data.js';
 
 const $ = (sel) => document.querySelector(sel);
@@ -231,6 +231,12 @@ export function renderAll() {
       </button>
       ${c.verify ? `<a class="cert__verify" href="${esc(c.verify)}" target="_blank" rel="noopener">Verify on Coursera ${icons.arrow}</a>` : ''}
     </div>`).join('');
+
+  // Gallery
+  $('#gallery-track').innerHTML = journey.map((g) => `
+    <button class="gallery__item" data-full="${esc(g.image)}" aria-label="View photo: ${esc(g.alt)}">
+      <img src="${esc(g.thumb)}" alt="${esc(g.alt)}" width="${g.w}" height="${g.h}" loading="lazy" decoding="async" />
+    </button>`).join('');
 
   // Avocations
   $('#avo').innerHTML = avocations.map((a, i) => `

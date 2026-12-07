@@ -460,6 +460,17 @@
   padding-right: max(var(--gutter), 10vw);
 }
 .certs .cert { width: clamp(280px, 26vw, 340px); flex: none; }
+/* Gallery: photos keep their own aspect ratio at a shared height. */
+.gallery__viewport { overflow-x: auto; scrollbar-width: none; overscroll-behavior-x: contain; }
+.gallery__viewport::-webkit-scrollbar { display: none; }
+.gallery {
+  display: flex; gap: 16px; width: max-content; padding-block: 8px 24px;
+  padding-left: max(var(--gutter), calc((100% - var(--maxw)) / 2 + var(--gutter)));
+  padding-right: max(var(--gutter), 10vw);
+}
+.gallery__item { flex: none; height: clamp(220px, 42svh, 420px); max-width: 86vw; padding: 0; border-radius: var(--radius); overflow: hidden; background: var(--chip); }
+.gallery__item img { height: 100%; width: auto; max-width: 100%; object-fit: cover; transition: transform 0.8s var(--ease); }
+.gallery__item:hover img { transform: scale(1.04); }
 .cert { overflow: hidden; display: flex; flex-direction: column; transition: transform 0.5s var(--ease); }
 .cert__open { text-align: left; display: flex; flex-direction: column; flex: 1; }
 .cert__verify { display: inline-flex; align-items: center; gap: 4px; padding: 0 24px 22px; font-size: 14px; font-weight: 500; color: var(--accent); }
@@ -480,7 +491,7 @@
   background: rgba(0, 0, 0, 0.82);
   backdrop-filter: blur(16px);
 }
-.lightbox img { max-height: 88vh; border-radius: 16px; box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6); }
+.lightbox img { max-height: 88vh; max-width: 92vw; border-radius: 16px; box-shadow: 0 30px 90px rgba(0, 0, 0, 0.6); }
 .lightbox__close { position: absolute; top: 16px; right: 20px; font-size: 36px; color: #fff; width: 48px; height: 48px; }
 
 /* ---------- Avocations ---------- */

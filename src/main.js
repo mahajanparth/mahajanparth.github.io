@@ -28,6 +28,7 @@ const $ = (sel) => document.querySelector(sel);
 const projectsStrip = initCarousel({ viewport: $('.projects__viewport'), prev: $('#projects-prev'), next: $('#projects-next'), bar: $('#projects-bar'), paged: true });
 initCarousel({ viewport: $('.xp__viewport'), prev: $('#xp-prev'), next: $('#xp-next'), bar: $('#xp-bar') });
 initCarousel({ viewport: $('.certs__viewport'), prev: $('#certs-prev'), next: $('#certs-next'), bar: $('#certs-bar') });
+initCarousel({ viewport: $('.gallery__viewport'), prev: $('#gallery-prev'), next: $('#gallery-next'), bar: $('#gallery-bar') });
 initFilters({ animate: !reduced, onChange: projectsStrip.reset });
 
 // YouTube facades: swap the poster for the player on click.
@@ -80,14 +81,14 @@ const artIo = new IntersectionObserver((entries) => entries.forEach(({ target, i
 }), { threshold: 0.4 });
 document.querySelectorAll('.pcard').forEach((c) => artIo.observe(c));
 
-// Certificate lightbox — focus moves into it, stays there, and returns to the opener.
+// Certificate and gallery lightbox — focus moves into it, stays there, and returns to the opener.
 const lb = document.querySelector('#lightbox');
 const lbImg = lb.querySelector('img');
 const lbClose = lb.querySelector('.lightbox__close');
 let opener = null;
 const closeLb = () => { lb.hidden = true; lenis?.start(); opener?.focus(); };
-document.querySelector('#certs').addEventListener('click', (e) => {
-  const btn = e.target.closest('.cert__open');
+const openLb = (e) => {
+  const btn = e.target.closest('.cert__open, .gallery__item');
   if (!btn) return;
   opener = btn;
   lbImg.src = btn.dataset.full;
@@ -96,7 +97,9 @@ document.querySelector('#certs').addEventListener('click', (e) => {
   lenis?.stop();
   lbClose.focus();
   if (!reduced) gsap.fromTo(lbImg, { scale: 0.9, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.45, ease: 'power3.out' });
-});
+};
+document.querySelector('#certs').addEventListener('click', openLb);
+document.querySelector('#gallery-track').addEventListener('click', openLb);
 lb.addEventListener('click', (e) => { if (e.target !== lbImg) closeLb(); });
 
 document.addEventListener('keydown', (e) => {
